@@ -8,7 +8,7 @@ A make.fun entry for [Your Game Character's One-Line Yelp Review of How You Play
 
 ## Entry
 
-> ★☆☆☆☆ He skipped my mom's funeral to sort potions, then asked why we're avenging her — her name's in the quest title. Loading tips know her better. Star's theirs; would not be controlled again.
+> ★☆☆☆☆ He mashed skip through my mother's funeral, then asked why we're avenging her. The loading-screen tips know her better than he does. Would not be controlled again.
 
 `main.py` (pure Python standard library) writes this single line to `MAKEFUN_OUTPUT_DIR/entry.txt`, defaulting to `/output/entry.txt`. The `entry.txt` in this repository is a static copy of the same line.
 
