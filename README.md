@@ -8,7 +8,7 @@ A make.fun entry for [Your Game Character's One-Line Yelp Review of How You Play
 
 ## Entry
 
-> ★☆☆☆☆ Same tutorial spike pit, 11 deaths before the first boss. He calls it 'learning the timing'; I call it my commute. One star, and it's for the pit — it never misses.
+> ★☆☆☆☆ He skipped my mom's funeral to sort potions, then asked why we're avenging her — her name's in the quest title. Loading tips know her better. Star's theirs; would not be controlled again.
 
 `main.py` (pure Python standard library) writes this single line to `MAKEFUN_OUTPUT_DIR/entry.txt`, defaulting to `/output/entry.txt`. The `entry.txt` in this repository is a static copy of the same line.
 
